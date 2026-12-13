@@ -4,13 +4,24 @@ I'm a Computer Science student at Blue Mountain Christian University, graduating
 
 I enjoy turning ideas into practical, reliable programs and improving them through testing, feedback, and iteration.
 
-## Technical Skills
+## Technical Stack
 
-- **Languages:** C, Python, JavaScript, HTML, CSS
-- **Tools:** Git, GitHub Actions, Docker, Google Cloud Run, PostgreSQL, GCC
+- **Languages:** Python, C, JavaScript, HTML, CSS
+- **Backend and data:** Node.js, Express, PostgreSQL
+- **Tooling and deployment:** Git, GitHub Actions, Docker, Google Cloud Run, GCC
 - **Currently learning:** APIs, web frameworks, databases, data analysis, DevOps, and cloud infrastructure
 
-## Featured project · Golfer Search Optimization
+## Featured Project · Rotate Array Technical Interview
+
+For my Python technical interview project, I implemented an in-place right rotation of an integer array. I compared copying into a second array with converting the input into a linked list, then chose three manual reversals to keep the original array and use constant extra space. Two custom nodes hold the left and right indices during each reversal. Reducing the rotation count modulo the array length handles counts larger than the input, while early returns handle empty arrays, single elements, and zero effective rotations. The final solution runs in O(n) time and O(1) extra space. I explained the approach in a five-step analysis and verified the expected outputs with six assertion cases.
+
+The interview brought together my software development, data science, and entrepreneurship interests. Software development was the core of the work: choosing a data structure, reasoning about complexity, and testing edge cases. My interest in data science shaped how I used concrete test inputs and expected outputs to check the result. The entrepreneurship connection was communicating a trade-off clearly. I had to explain what the solution accomplished, why I chose it, and when simpler integer pointers would make sense for someone maintaining the code.
+
+![Six passing Python test cases from the Rotate Array demonstration.](assets/rotate-array-demo.png)
+
+[Project README and Python source](projects/rotate-array)
+
+## Golfer Search Optimization
 
 I built a C search tool that counts golfers who are available, within a requested skill range, and close enough to play. The original version walked a linked list and inspected every profile on every query. I moved available profiles into a contiguous array, sorted them by skill, and used binary searches to narrow the range before running the distance check. The final implementation preserved the original results and ran 14.99× faster for search at one million profiles, reducing median latency from 5.967 ms to 0.398 ms per query with both builds compiled at GCC -O2. I measured setup separately because building the index takes extra time. On the test workload, that cost paid off after about seven queries.
 
@@ -26,18 +37,6 @@ A golf matchmaking app where players can opt into discovery, filter profiles by 
 
 [Live app](https://fairway-match-1053892050255.us-central1.run.app/) · [Source code](https://github.com/Bigdbetd/fairway-match)
 
-## Current Projects
-
-- **Product Recommendation Engine:** A Python tool that uses lists, sets, intersections, and match-based ranking.
-- **CampusConnect:** A campus events application featuring event data collection, APIs, SQLite, routes, templates, and testing.
-- **MotivateMe:** A Python MVP focused on motivation and goal tracking.
-
-## Learning Goals
-
-- Grow as a full-stack and backend engineer.
-- Build stronger skills in APIs, databases, cloud infrastructure, and deployment.
-- Practice testing and collaborative software development workflows.
-
 ## Beyond Code
 
 As a college student and competitive athlete, I bring discipline, teamwork, curiosity, and a continuous-improvement mindset to every project. I'm especially interested in sports technology, cybersecurity, and understanding how complex systems work.
@@ -45,7 +44,8 @@ As a college student and competitive athlete, I bring discipline, teamwork, curi
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/drew-newman-88623b358/)
-- Explore my repositories here on GitHub.
+- [Download my résumé (PDF)](assets/drew-newman-resume.pdf)
+- [Explore my other repositories](https://github.com/Bigdbetd?tab=repositories)
 
 ---
 
